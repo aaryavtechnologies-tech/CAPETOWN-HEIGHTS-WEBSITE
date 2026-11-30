@@ -2547,7 +2547,7 @@ document.addEventListener('DOMContentLoaded', () => {
       is_primary: 1,
       phone: "9081464545",
       phone_subtitle: "Available for direct inquiries & site visit coordination",
-      email: "info@niraliinfra.com",
+      email: "cpth45@gmail.com",
       address: "Ultan Faliya Road, Police Line Road, Silvassa, Dadra and Nagar Haveli and Daman and Diu – 396230.",
       plus_code: "7XGW+V9, Silvassa",
       developer_name: "Nirali infra",
