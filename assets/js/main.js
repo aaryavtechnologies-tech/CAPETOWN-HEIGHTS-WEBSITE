@@ -576,8 +576,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (item.title) usedTitles.add(item.title.trim().toLowerCase());
 
-        // Update Title
-        if (titleEl && item.title) {
+        // Update Title (never overwrite Maintenance Room with legacy 10 Yrs Maintenance)
+        if (titleEl && item.title && !(cardTitle === 'maintenance room' && item.title.trim().toLowerCase() === '10 yrs maintenance')) {
           titleEl.textContent = item.title;
         }
 
