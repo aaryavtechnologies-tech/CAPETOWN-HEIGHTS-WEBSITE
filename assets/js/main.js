@@ -697,13 +697,10 @@ document.addEventListener('DOMContentLoaded', () => {
         phoneSubEl.textContent = c.phone_subtitle;
       }
 
-      // Address
+      // Address (keep footerAddress as Silvassa, Dadra and Nagar Haveli)
       if (c.address) {
         const cleanAddr = String(c.address).trim();
         if (addressEl) addressEl.textContent = cleanAddr;
-        document.querySelectorAll('#footerAddress').forEach(el => {
-          el.textContent = cleanAddr;
-        });
       }
 
       // Plus Code

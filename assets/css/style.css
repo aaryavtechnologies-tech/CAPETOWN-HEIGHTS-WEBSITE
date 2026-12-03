@@ -2894,8 +2894,10 @@ body.menu-open {
 .footer-developer-group {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 0.35rem;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  gap: 0.45rem;
   margin-bottom: 1.35rem;
 }
 
@@ -2909,17 +2911,17 @@ body.menu-open {
 
 .footer-col-brand .footer-nirali-logo,
 .footer-col-brand .nirali-footer-brand-logo {
-  height: 44px;
+  height: 46px;
   width: auto;
-  max-width: 135px;
+  max-width: 140px;
   background: transparent;
   padding: 0;
   border-radius: 0;
   box-shadow: none;
   display: block;
-  margin-bottom: 0;
+  margin: 0 auto;
   object-fit: contain;
-  filter: brightness(1.4) drop-shadow(0 1px 4px rgba(255, 255, 255, 0.22));
+  filter: brightness(0.45) contrast(1.45) saturate(1.2);
 }
 
 .footer-desc {
