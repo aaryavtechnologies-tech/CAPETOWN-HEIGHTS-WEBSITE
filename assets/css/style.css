@@ -2926,7 +2926,8 @@ body.menu-open {
   border-radius: 0;
   box-shadow: none;
   display: block;
-  margin: 0;
+  align-self: center;
+  margin: 0 auto;
   object-fit: contain;
   filter: none;
 }
