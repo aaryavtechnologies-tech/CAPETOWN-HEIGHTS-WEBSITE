@@ -116,7 +116,7 @@ app.post('/api/enquiries', async (req, res) => {
     console.error('[Enquiry Error]', err);
     res.status(500).json({
       success: false,
-      message: 'An error occurred while saving your enquiry. Please call us directly at 9081464545.'
+      message: 'An error occurred while saving your enquiry. Please call us directly at 9081 46 45 45.'
     });
   }
 });
@@ -740,7 +740,7 @@ app.post(['/api/admin/contact', '/api/admin/contacts'], authenticateAdmin, async
         isPrimaryVal,
         phone.trim(),
         (phone_subtitle || 'Available for direct inquiries & site visit coordination').trim(),
-        (email || 'info@niraliinfra.com').trim(),
+        (email || 'cpth45@gmail.com').trim(),
         address.trim(),
         (plus_code || '7XGW+V9, Silvassa').trim(),
         (developer_name || 'Nirali infra').trim(),
@@ -757,7 +757,7 @@ app.post(['/api/admin/contact', '/api/admin/contacts'], authenticateAdmin, async
     try {
       const contentJson = JSON.stringify({
         phone: phone.trim(),
-        email: (email || 'info@niraliinfra.com').trim(),
+        email: (email || 'cpth45@gmail.com').trim(),
         address: address.trim(),
         developer: (developer_name || 'Nirali infra').trim()
       });
@@ -842,7 +842,7 @@ app.put(['/api/admin/contact/:id', '/api/admin/contacts/:id'], authenticateAdmin
       try {
         const contentJson = JSON.stringify({
           phone: phone.trim(),
-          email: (email || 'info@niraliinfra.com').trim(),
+          email: (email || 'cpth45@gmail.com').trim(),
           address: address.trim(),
           developer: (developer_name || 'Nirali infra').trim()
         });

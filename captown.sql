@@ -156,5 +156,5 @@ CREATE TABLE `website_content` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 INSERT INTO `website_content` (`id`, `section`, `content`) VALUES
-('contact-info', 'contact', '{\"phone\":\"9081464545\",\"email\":\"info@capetownheights.com\",\"address\":\"Silvassa, Dadra & Nagar Haveli and Daman & Diu\",\"developer\":\"Nirali infra\"}'),
+('contact-info', 'contact', '{\"phone\":\"9081 46 45 45\",\"email\":\"cpth45@gmail.com\",\"address\":\"Silvassa, Dadra & Nagar Haveli and Daman & Diu\",\"developer\":\"Nirali infra\"}'),
 ('meta-highlights', 'hero', '{\"amenitiesCount\":40,\"totalFloors\":\"G+14\",\"possession\":\"2027\",\"rating\":\"4.6\"}');

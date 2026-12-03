@@ -114,9 +114,9 @@ let defaultContacts = [
     id: "contact-01",
     title: "Capetown Heights Project Office",
     is_primary: 1,
-    phone: "9081464545",
+    phone: "9081 46 45 45",
     phone_subtitle: "Available for direct inquiries & site visit coordination",
-    email: "info@niraliinfra.com",
+    email: "cpth45@gmail.com",
     address: "Ultan Faliya Road, Police Line Road, Silvassa, Dadra and Nagar Haveli and Daman and Diu – 396230.",
     plus_code: "7XGW+V9, Silvassa",
     developer_name: "Nirali infra",
@@ -553,7 +553,7 @@ export async function onRequest(context) {
 
       return jsonResponse({
         success: true,
-        message: "Thank you, " + name + "! Your inquiry has been saved into our system. For immediate project assistance, please call 9081464545.",
+        message: "Thank you, " + name + "! Your inquiry has been saved into our system. For immediate project assistance, please call 9081 46 45 45.",
         enquiry: newEnq
       });
     }
@@ -846,7 +846,7 @@ export async function onRequest(context) {
         is_primary: body.is_primary ? 1 : 0,
         phone: body.phone.trim(),
         phone_subtitle: (body.phone_subtitle || "Available for direct inquiries & site visit coordination").trim(),
-        email: (body.email || "info@niraliinfra.com").trim(),
+        email: (body.email || "cpth45@gmail.com").trim(),
         address: body.address.trim(),
         plus_code: (body.plus_code || "7XGW+V9, Silvassa").trim(),
         developer_name: (body.developer_name || "Nirali infra").trim(),

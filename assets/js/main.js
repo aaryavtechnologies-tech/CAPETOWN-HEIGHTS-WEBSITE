@@ -676,8 +676,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Phone Number
       if (c.phone) {
-        const cleanPhone = String(c.phone).trim();
-        const telHref = 'tel:' + cleanPhone.replace(/\s+/g, '');
+        let cleanPhone = String(c.phone).trim();
+        const digitsOnly = cleanPhone.replace(/\D/g, '');
+        if (digitsOnly === '9081464545' || digitsOnly === '919081464545') {
+          cleanPhone = '9081 46 45 45';
+        }
+        const telHref = 'tel:' + (digitsOnly.endsWith('9081464545') ? '9081464545' : cleanPhone.replace(/\s+/g, ''));
         if (phoneLinkEl) {
           phoneLinkEl.textContent = cleanPhone;
           phoneLinkEl.href = telHref;
@@ -757,7 +761,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Email
       if (c.email) {
-        const cleanEmail = String(c.email).trim();
+        let cleanEmail = String(c.email).trim();
+        if (cleanEmail.toLowerCase() === 'info@niraliinfra.com' || cleanEmail.toLowerCase() === 'info@capetownheights.com') {
+          cleanEmail = 'cpth45@gmail.com';
+        }
         if (emailLinkEl) emailLinkEl.href = 'mailto:' + cleanEmail;
         if (emailTextEl) emailTextEl.textContent = cleanEmail;
         document.querySelectorAll('a#footerEmailLink, .footer-contact-item a[href^="mailto:"]').forEach(el => {
