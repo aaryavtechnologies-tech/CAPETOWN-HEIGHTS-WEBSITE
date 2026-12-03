@@ -1170,10 +1170,43 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.appendChild(stack);
   }
 
+  function initReelsCarousel() {
+    const track = document.getElementById('reelsTrack');
+    const prevBtn = document.getElementById('reelsPrevBtn');
+    const nextBtn = document.getElementById('reelsNextBtn');
+    if (!track) return;
+
+    function getStep() {
+      const card = track.querySelector('.reel-card');
+      return card ? card.offsetWidth + 24 : 344;
+    }
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        if (track.scrollLeft <= 10) {
+          track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' });
+        } else {
+          track.scrollBy({ left: -getStep(), behavior: 'smooth' });
+        }
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        if (track.scrollLeft + track.clientWidth >= track.scrollWidth - 20) {
+          track.scrollTo({ left: 0, behavior: 'smooth' });
+        } else {
+          track.scrollBy({ left: getStep(), behavior: 'smooth' });
+        }
+      });
+    }
+  }
+
   loadDynamicAmenities();
   loadDynamicContactInfo();
   loadDynamicGallery();
   initEmiCalculator();
   initReviewsSlider();
+  initReelsCarousel();
   initFloatingContactButtons();
 });
