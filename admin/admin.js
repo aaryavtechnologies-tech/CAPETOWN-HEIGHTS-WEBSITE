@@ -2545,7 +2545,7 @@ document.addEventListener('DOMContentLoaded', () => {
       id: "contact-01",
       title: "Capetown Heights Project Office",
       is_primary: 1,
-      phone: "9081464545",
+      phone: "9081 46 45 45",
       phone_subtitle: "Available for direct inquiries & site visit coordination",
       email: "cpth45@gmail.com",
       address: "Ultan Faliya Road, Police Line Road, Silvassa, Dadra and Nagar Haveli and Daman and Diu – 396230.",

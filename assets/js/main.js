@@ -311,7 +311,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .then(res => res.json())
         .then(data => {
           if (successAlert) {
-            successAlert.textContent = 'Thank you, ' + nameInput.value.trim() + '! Your inquiry has been saved into our system. For immediate project assistance, please call 9081464545.';
+            successAlert.textContent = 'Thank you, ' + nameInput.value.trim() + '! Your inquiry has been saved into our system. For immediate project assistance, please call 9081 46 45 45.';
             successAlert.classList.add('visible');
           }
           contactForm.reset();
@@ -319,7 +319,7 @@ document.addEventListener('DOMContentLoaded', () => {
         .catch(err => {
           console.error('Submission fallback:', err);
           if (successAlert) {
-            successAlert.textContent = 'Thank you, ' + nameInput.value.trim() + '. Your inquiry has been noted. For immediate assistance, please call directly at 9081464545.';
+            successAlert.textContent = 'Thank you, ' + nameInput.value.trim() + '. Your inquiry has been noted. For immediate assistance, please call directly at 9081 46 45 45.';
             successAlert.classList.add('visible');
           }
           contactForm.reset();
@@ -549,6 +549,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!Array.isArray(amenities) || amenities.length === 0) return;
 
       const currentCards = document.querySelectorAll('.amenity-bg-card');
+      const usedTitles = new Set();
 
       currentCards.forEach(card => {
         const titleEl = card.querySelector('.amenity-bg-title');
@@ -557,15 +558,23 @@ document.addEventListener('DOMContentLoaded', () => {
         const numText = badgeEl ? badgeEl.textContent.trim().replace(/[^0-9]/g, '') : '';
         const dynNum = card.getAttribute('data-dynamic-num');
 
-        // Match amenity item by title or num identifier
-        const item = amenities.find(a => {
-          if (a.title && a.title.trim().toLowerCase() === cardTitle) return true;
-          if (dynNum && String(a.num).replace(/[^0-9]/g, '') === String(dynNum).replace(/[^0-9]/g, '')) return true;
-          if (numText && String(a.num).replace(/[^0-9]/g, '') === numText) return true;
-          return false;
-        });
+        // Match amenity item by title first, then by num identifier (without duplicating titles)
+        let item = amenities.find(a => a.title && a.title.trim().toLowerCase() === cardTitle);
+        if (!item) {
+          item = amenities.find(a => {
+            const t = a.title ? a.title.trim().toLowerCase() : '';
+            if (t && usedTitles.has(t)) return false;
+            if (dynNum && String(a.num).replace(/[^0-9]/g, '') === String(dynNum).replace(/[^0-9]/g, '')) return true;
+            if (numText && String(a.num).replace(/[^0-9]/g, '') === numText) return true;
+            return false;
+          });
+        }
 
-        if (!item) return;
+        if (!item) {
+          if (cardTitle) usedTitles.add(cardTitle);
+          return;
+        }
+        if (item.title) usedTitles.add(item.title.trim().toLowerCase());
 
         // Update Title
         if (titleEl && item.title) {
