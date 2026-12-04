@@ -3128,6 +3128,18 @@ body.menu-open {
   transform: translate(1px, -1px);
 }
 
+.footer-tc-link {
+  color: #2D1C0E;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.footer-tc-link:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
 /* ==========================================================================
    RESPONSIVENESS & MEDIA QUERIES
    ========================================================================== */
