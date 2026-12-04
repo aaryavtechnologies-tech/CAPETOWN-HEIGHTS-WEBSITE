@@ -3128,6 +3128,12 @@ body.menu-open {
   transform: translate(1px, -1px);
 }
 
+.footer-bottom-tc {
+  text-align: center;
+  margin-top: 1.25rem;
+  font-size: 0.85rem;
+}
+
 .footer-tc-link {
   color: #2D1C0E;
   font-weight: 500;
