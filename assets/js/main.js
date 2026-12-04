@@ -576,8 +576,8 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (item.title) usedTitles.add(item.title.trim().toLowerCase());
 
-        // Update Title (never overwrite Maintenance Room with legacy 10 Yrs Maintenance)
-        if (titleEl && item.title && !(cardTitle === 'maintenance room' && item.title.trim().toLowerCase() === '10 yrs maintenance')) {
+        // Update Title (never overwrite Maintenance Room or Gym with legacy titles)
+        if (titleEl && item.title && !(cardTitle === 'maintenance room' && item.title.trim().toLowerCase() === '10 yrs maintenance') && !(cardTitle === 'gym' && item.title.trim().toLowerCase() === 'big gym')) {
           titleEl.textContent = item.title;
         }
 

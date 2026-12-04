@@ -136,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
   {
     "num": "02",
     "img": "assets/images/amenities/gym.jpg",
-    "title": "Big Gym",
+    "title": "Gym",
     "desc": "Contemporary fitness center equipped with premium cardio and strength-training equipment for daily health routines."
   },
   {
