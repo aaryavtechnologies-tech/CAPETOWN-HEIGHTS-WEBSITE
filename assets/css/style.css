@@ -3129,6 +3129,8 @@ body.menu-open {
 }
 
 .footer-bottom-tc {
+  width: 100%;
+  display: block;
   text-align: center;
   margin-top: 1.25rem;
   font-size: 0.85rem;
