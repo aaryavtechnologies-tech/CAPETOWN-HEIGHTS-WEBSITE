@@ -550,6 +550,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const currentCards = document.querySelectorAll('.amenity-bg-card');
       const usedTitles = new Set();
+      const existingCardTitles = new Set(
+        Array.from(currentCards)
+          .map(c => c.querySelector('.amenity-bg-title')?.textContent.trim().toLowerCase())
+          .filter(Boolean)
+      );
 
       currentCards.forEach(card => {
         const titleEl = card.querySelector('.amenity-bg-title');
@@ -563,7 +568,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!item) {
           item = amenities.find(a => {
             const t = a.title ? a.title.trim().toLowerCase() : '';
-            if (t && usedTitles.has(t)) return false;
+            if (t && (usedTitles.has(t) || (existingCardTitles.has(t) && t !== cardTitle))) return false;
             if (dynNum && String(a.num).replace(/[^0-9]/g, '') === String(dynNum).replace(/[^0-9]/g, '')) return true;
             if (numText && String(a.num).replace(/[^0-9]/g, '') === numText) return true;
             return false;
@@ -576,8 +581,13 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (item.title) usedTitles.add(item.title.trim().toLowerCase());
 
-        // Update Title (never overwrite Maintenance Room or Gym with legacy titles)
-        if (titleEl && item.title && !(cardTitle === 'maintenance room' && item.title.trim().toLowerCase() === '10 yrs maintenance') && !(cardTitle === 'gym' && item.title.trim().toLowerCase() === 'big gym')) {
+        // Update Title (never overwrite renamed cards with legacy titles)
+        const incomingLower = item.title ? item.title.trim().toLowerCase() : '';
+        const isLegacyOverwrite =
+          (cardTitle === 'maintenance room' && incomingLower === '10 yrs maintenance') ||
+          (cardTitle === 'gym' && incomingLower === 'big gym') ||
+          (cardTitle === 'car parking' && incomingLower === 'allotted car parking');
+        if (titleEl && item.title && !isLegacyOverwrite) {
           titleEl.textContent = item.title;
         }
 
