@@ -372,12 +372,12 @@ document.addEventListener('DOMContentLoaded', () => {
       },
       {
         url: 'assets/images/hero-carousel/hero-slide-6.jpg',
-        alt: 'Capetown Heights Luxury Master Bedroom Suite with Designer Wood Paneling',
+        alt: 'Capetown Heights Resort-Style Swimming Pool & Relaxation Deck',
         positionClass: 'pos-center'
       },
       {
         url: 'assets/images/hero-carousel/hero-slide-7.jpg',
-        alt: 'Capetown Heights Premium Bedroom Suite with Contemporary Ambient Niche Lighting',
+        alt: 'Capetown Heights Rooftop Terrace Garden & Evening Gazebo Lounge',
         positionClass: 'pos-center'
       }
     ];
