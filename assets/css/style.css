@@ -2909,72 +2909,21 @@ body.menu-open {
   width: 100%;
   height: 1px;
   background: rgba(255, 255, 255, 0.35);
-  margin-bottom: 0.7rem;
-}
-
-.footer-developed-heading {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  gap: 0.65rem;
-  margin-bottom: 0.85rem;
-}
-
-.footer-developed-heading::before,
-.footer-developed-heading::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: rgba(255, 255, 255, 0.22);
-}
-
-.footer-developed-heading span {
-  font-size: 0.625rem;
-  text-transform: uppercase;
-  letter-spacing: 0.22em;
-  color: rgba(255, 255, 255, 0.88);
-  font-weight: 500;
-  line-height: 1;
-  white-space: nowrap;
+  margin-bottom: 1rem;
 }
 
 .footer-developer-group {
   display: inline-flex;
-  flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 0.6rem;
   margin-bottom: 1.15rem;
 }
 
 .footer-nirali-mark {
-  height: 36px;
+  height: 64px;
   width: auto;
   display: block;
   object-fit: contain;
-}
-
-.footer-nirali-text {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  line-height: 1.05;
-}
-
-.footer-nirali-name {
-  font-size: 1.18rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  color: #FFFFFF;
-}
-
-.footer-nirali-sub {
-  font-size: 0.54rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  color: rgba(255, 255, 255, 0.82);
-  margin-top: 2px;
-  white-space: nowrap;
 }
 
 .footer-brand-lockup .footer-social-row {
