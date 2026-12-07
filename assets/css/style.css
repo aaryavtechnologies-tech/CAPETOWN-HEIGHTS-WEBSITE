@@ -2919,11 +2919,19 @@ body.menu-open {
   margin-bottom: 1.15rem;
 }
 
-.footer-nirali-mark {
-  height: 64px;
+.footer-nirali-mark,
+.footer-nirali-logo {
+  height: 70px;
   width: auto;
+  max-width: 170px;
   display: block;
   object-fit: contain;
+  background: transparent;
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  filter: none;
 }
 
 .footer-brand-lockup .footer-social-row {
