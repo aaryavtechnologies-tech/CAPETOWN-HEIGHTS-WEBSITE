@@ -586,7 +586,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const isLegacyOverwrite =
           (cardTitle === 'maintenance room' && incomingLower === '10 yrs maintenance') ||
           (cardTitle === 'gym' && incomingLower === 'big gym') ||
-          (cardTitle === 'car parking' && incomingLower === 'allotted car parking');
+          (cardTitle === 'parking' && (incomingLower === 'allotted car parking' || incomingLower === 'car parking'));
         if (titleEl && item.title && !isLegacyOverwrite) {
           titleEl.textContent = item.title;
         }
