@@ -2394,11 +2394,11 @@ body.menu-open {
 
 .developer-logo-wrap {
   flex-shrink: 0;
-  max-width: 240px;
-  padding: 1.5rem;
-  background: var(--bg-ivory);
-  border-radius: var(--radius-md);
-  border: 1px solid var(--border-color);
+  max-width: 210px;
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+  border: none;
   display: flex;
   align-items: center;
   justify-content: center;
