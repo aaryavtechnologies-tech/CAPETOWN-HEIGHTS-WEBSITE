@@ -2394,7 +2394,7 @@ body.menu-open {
 
 .developer-logo-wrap {
   flex-shrink: 0;
-  max-width: 210px;
+  max-width: 140px;
   padding: 0;
   background: transparent;
   border-radius: 0;
@@ -2406,6 +2406,7 @@ body.menu-open {
 
 .developer-logo-img {
   width: 100%;
+  max-width: 140px;
   height: auto;
   object-fit: contain;
 }
